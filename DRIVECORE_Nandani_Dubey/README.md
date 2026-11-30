@@ -1,7 +1,7 @@
 # DRIVECORE: Four-Motor Driver Board with Encoder Feedback
 
 **Author:** Nandani Dubey
-**Programme:** FOSSEE eSim Semester Long Internship, Autumn 2026 (Task 7)
+**Programme:** FOSSEE eSim Internship, Winter 2026 (Task 7)
 **Tool:** eSim 2.6
 
 ## Overview
